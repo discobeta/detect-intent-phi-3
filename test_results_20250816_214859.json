@@ -1,0 +1,135 @@
+{
+  "total": 300,
+  "correct": 273,
+  "incorrect": 27,
+  "errors": 0,
+  "by_intent": {
+    "UPDATE_CLIENT": 5,
+    "GET_CLIENT": 10,
+    "HELP": 3,
+    "UNKNOWN": 8,
+    "DELETE_CLIENT": 1
+  },
+  "incorrect_samples": [
+    {
+      "input": "Consultation became full client",
+      "classified_as": "UPDATE_CLIENT",
+      "confidence": 0.85,
+      "reasoning": "The phrase suggests that the consultation status of a potential or existing client has changed to 'full', which implies an update in their information."
+    },
+    {
+      "input": "New ongoing client relationship",
+      "classified_as": "UPDATE_CLIENT",
+      "confidence": 0.85,
+      "reasoning": "The phrase suggests that the speaker is referring to an existing client and wants to update or modify something about their current business relationship."
+    },
+    {
+      "input": "Client meeting in an hour, need them in system",
+      "classified_as": "GET_CLIENT",
+      "confidence": 0.85,
+      "reasoning": ""
+    },
+    {
+      "input": "ASAP client profile needed",
+      "classified_as": "GET_CLIENT",
+      "confidence": 0.85,
+      "reasoning": "The phrase 'ASAP' indicates urgency and the context suggests that a quick retrieval of client information is required."
+    },
+    {
+      "input": "Can you walk me through adding a client?",
+      "classified_as": "HELP",
+      "confidence": 0.98,
+      "reasoning": "The user is asking for assistance in the process of creating or registering a new client."
+    },
+    {
+      "input": "Can you guide me through client setup?",
+      "classified_as": "HELP",
+      "confidence": 0.87,
+      "reasoning": "The phrase 'guide me' indicates the user is seeking assistance or help with a task."
+    },
+    {
+      "input": "What's the client addition process?",
+      "classified_as": "GET_CLIENT",
+      "confidence": 0.85,
+      "reasoning": "The user is asking for information on how to add a new client which aligns with retrieving or finding project (or in this case, client) information."
+    },
+    {
+      "input": "New person for the system",
+      "classified_as": "GET_CLIENT",
+      "confidence": 0.85,
+      "reasoning": "The phrase 'new person' suggests that a new client is being referred to and thus aligns with retrieving or adding information about them."
+    },
+    {
+      "input": "Entry needed",
+      "classified_as": "UNKNOWN",
+      "confidence": 0.65,
+      "reasoning": "The phrase 'Entry needed' is vague and does not clearly indicate a specific intent related to client or project management within the provided categories."
+    },
+    {
+      "input": "Setup required",
+      "classified_as": "UNKNOWN",
+      "confidence": 0.65,
+      "reasoning": "The phrase 'setup required' is vague and does not clearly indicate a specific intent related to client or project management within the provided categories."
+    },
+    {
+      "input": "Someone new",
+      "classified_as": "GET_CLIENT",
+      "confidence": 0.75,
+      "reasoning": "The phrase 'someone new' suggests the intent to retrieve or add a client information which aligns with the get_client category."
+    },
+    {
+      "input": "Patient client profile",
+      "classified_as": "GET_CLIENT",
+      "confidence": 0.85,
+      "reasoning": "The phrase 'patient client' suggests the intent is to retrieve or view information about a specific client."
+    },
+    {
+      "input": "Consultant-client relationship",
+      "classified_as": "UNKNOWN",
+      "confidence": 0.75,
+      "reasoning": "The phrase 'consultant-client relationship' does not directly match any of the defined intents and seems to be a general statement about business relationships rather than an actionable request."
+    },
+    {
+      "input": "Billing contact client",
+      "classified_as": "GET_CLIENT",
+      "confidence": 0.85,
+      "reasoning": "The phrase 'billing contact' suggests the need to retrieve or find a specific client related to billing."
+    },
+    {
+      "input": "Project lead client",
+      "classified_as": "UNKNOWN",
+      "confidence": 0.65,
+      "reasoning": "The phrase 'Project lead client' is unclear and does not directly match any of the defined intents or their variants."
+    },
+    {
+      "input": "Begin client processing",
+      "classified_as": "UNKNOWN",
+      "confidence": 0.85,
+      "reasoning": "The phrase 'begin' suggests initiating a process which aligns with the intent of starting or beginning something."
+    },
+    {
+      "input": "Need to recreate client that was deleted",
+      "classified_as": "DELETE_CLIENT",
+      "confidence": 0.8,
+      "reasoning": "The phrase 'recreate' suggests the intent is related to a previous action of deleting which aligns with the delete_client category."
+    },
+    {
+      "input": "Client setup failed, try again",
+      "classified_as": "UNKNOWN",
+      "confidence": 0.75,
+      "reasoning": "The statement indicates a problem occurred during an operation but does not explicitly mention creating or deleting clients, updating client information, retrieving project details, etc."
+    },
+    {
+      "input": "Redo client registration",
+      "classified_as": "UPDATE_CLIENT",
+      "confidence": 0.85,
+      "reasoning": "The phrase 'redo' suggests that the user wants to modify or update an existing action (in this case, a previous attempt at registering a client), which aligns with the intent of updating client information."
+    },
+    {
+      "input": "Client creation didn't work",
+      "classified_as": "UNKNOWN",
+      "confidence": 0.75,
+      "reasoning": "The statement is ambiguous and does not clearly indicate a specific intent related to client management tasks."
+    }
+  ]
+}
